@@ -1,4 +1,4 @@
-## 1. Harvester Installation 
+## 1. [Harvester Installation and Confirguration](https://github.com/wangliarchi/Harvester-Q-A/wiki/Harvester-Installation-and-Configuration)
 ## 2. Export Orders 
 ## 3. Find Orders
 ## 4. Confirm Shipment 
